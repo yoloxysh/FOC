@@ -1,0 +1,18 @@
+# Keil build output and local debugger state
+/project/MDK_V5/objects/
+/project/MDK_V5/listings/
+*.uvguix.*
+*.uvoptx
+*.uvprojx.bak
+*.bak
+*.dep
+# Host tests and editor state
+__pycache__/
+*.pyc
+/bench.exe
+/bench
+/.venv/
+/.zig-cache/
+/.vscode/
+/.idea/
+.env
